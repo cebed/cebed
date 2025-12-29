@@ -1,61 +1,78 @@
-## Hi there I am Daniel Cebe 👋
+## Hi there, I’m Daniel Cebe 👋
 
+🚀 **Currently Working On**  
+**Etraveli Group** – Building travel technology solutions
 
-🚀 Currently Working On
-Etraveli Group - Building travel technology solutions
+---
 
-🌱 Learning & Growing
-Java - Currently improving Java skills/development
-Python - In my bucketlist will be one of my upcoming learnings
+🌱 **Learning & Growing**
+- **Java** – Improving skills and deepening development knowledge
+- **Python** – On my learning roadmap and upcoming focus
 
-🎓 Education
-Bachelor's Degree in Computer Science Chalmers University Gothenburg Sweden
+---
 
-💼 Professional Experience
-Etraveli Group
-Current Position - Gothenburg, Sweden
+🎓 **Education**
+- **Bachelor’s Degree in Computer Science**  
+  Chalmers University of Technology, Gothenburg, Sweden
 
-Working on travel technology solutions
-Contributing to scalable systems that serve millions of users
-Tech: React, GraphQL, Monorepo, Java, Playright
+---
 
-More working experiences can be read on my linkedin : https://www.linkedin.com/in/danielcebe/details/experience/
+💼 **Professional Experience**
+**Etraveli Group** — Gothenburg, Sweden  
+*Current Position*
 
-🛠️ Technologies & Tools
+- Building travel technology solutions
+- Contributing to scalable systems serving millions of users
+- **Tech:** React, GraphQL, Monorepo, Java, Playwright
 
-JavaScript/TypeScript
-Java
-Node.js
-Firebase
-Docker
-Git
-CI/CD
-AWS
-Netlify
-Cypress
-Playwright
-Jest
-Story book
-React
-Vue
-Jenkins
-Github Actions
+🔗 More experience on [LinkedIn](https://www.linkedin.com/in/danielcebe/details/experience/)
 
+---
 
-Tools & Platforms:
+🛠️ **Technologies & Tools**
 
-VSCODE
-INTELLIJ
-ITERM
-GITHUB ACTIONS
-JENKINS
+**Languages & Frameworks**
+- JavaScript / TypeScript
+- Java
+- Node.js
+- React
+- Vue
 
-🎯 Interests & Hobbies
-Football - My favourite hobby playing in my sparetime
-Family - Spending time on activities with my family
+**Testing & Tooling**
+- Jest
+- Cypress
+- Playwright
+- Storybook
 
-📫 Let's Connect!
-Email: daniel.cebe@hotmail.com
+**DevOps & Cloud**
+- Docker
+- Firebase
+- AWS
+- Netlify
+- CI/CD
+- Jenkins
+- GitHub Actions
+
+---
+
+🧰 **Tools & Platforms**
+- VS Code
+- IntelliJ IDEA
+- iTerm
+- GitHub Actions
+- Jenkins
+
+---
+
+🎯 **Interests & Hobbies**
+- ⚽ Football – Playing in my spare time
+- 👨‍👩‍👧‍👦 Family – Spending quality time together
+
+---
+
+📫 **Let’s Connect**
+- 📧 Email: **daniel.cebe@hotmail.com**
+
 
 🌍 About Me
 Based in Sweden 🇸🇪
